@@ -1,0 +1,82 @@
+{
+  "players": {
+    "train": 35467,
+    "validation": 5540,
+    "test": 5038
+  },
+  "test_frames": 62758,
+  "rmse_yards": {
+    "Stands still": [
+      {
+        "All": 4.317894145520991,
+        "Defensive Coverage": 4.112395192704707,
+        "Targeted Receiver": 4.792012974992218
+      }
+    ],
+    "Keeps the same speed and direction": [
+      {
+        "All": 1.6453457897935628,
+        "Defensive Coverage": 1.7533869360844812,
+        "Targeted Receiver": 1.338532512813763
+      }
+    ],
+    "Same, but the receiver runs to the ball": [
+      {
+        "All": 1.637831231702064,
+        "Defensive Coverage": 1.7533869360844812,
+        "Targeted Receiver": 1.3059431498951948
+      }
+    ],
+    "One model per role": [
+      {
+        "All": 0.7445195317268372,
+        "Defensive Coverage": 0.8160067796707153,
+        "Targeted Receiver": 0.5255268812179565
+      },
+      {
+        "All": 0.7596168518066406,
+        "Defensive Coverage": 0.838735818862915,
+        "Targeted Receiver": 0.5115988254547119
+      },
+      {
+        "All": 0.7234728932380676,
+        "Defensive Coverage": 0.7893511056900024,
+        "Targeted Receiver": 0.5243472456932068
+      }
+    ],
+    "One shared model": [
+      {
+        "All": 0.7391153573989868,
+        "Defensive Coverage": 0.8155062794685364,
+        "Targeted Receiver": 0.5002070069313049
+      },
+      {
+        "All": 0.7170081734657288,
+        "Defensive Coverage": 0.7943792939186096,
+        "Targeted Receiver": 0.4717595875263214
+      },
+      {
+        "All": 0.7185580134391785,
+        "Defensive Coverage": 0.7951163649559021,
+        "Targeted Receiver": 0.4768731892108917
+      }
+    ],
+    "One model per role, no nearby players": [
+      {
+        "All": 0.7234577536582947,
+        "Defensive Coverage": 0.7987659573554993,
+        "Targeted Receiver": 0.48742812871932983
+      },
+      {
+        "All": 0.7034068703651428,
+        "Defensive Coverage": 0.7636194229125977,
+        "Targeted Receiver": 0.523977518081665
+      },
+      {
+        "All": 0.7172514796257019,
+        "Defensive Coverage": 0.7826950550079346,
+        "Targeted Receiver": 0.5193426012992859
+      }
+    ]
+  }
+}
